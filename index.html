@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuis AI Interaktif - Pembelajaran Modern</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="quiz-container">
+        <header>
+            <h1>Kuis Dasar Kecerdasan Buatan (AI)</h1>
+            <p id="question-counter">Soal 1 dari 10</p>
+        </header>
+
+        <div id="quiz-card" class="question-card">
+            <h2 id="question-text"></h2>
+            
+            <div id="options-container" class="options-grid">
+                </div>
+
+            <p id="info-text" class="info-text"></p>
+        </div>
+
+        <div class="navigation-controls">
+            <button id="prev-btn" class="nav-btn secondary-btn" disabled>
+                &larr; Sebelumnya
+            </button>
+            <button id="next-btn" class="nav-btn primary-btn" disabled>
+                Selanjutnya &rarr;
+            </button>
+        </div>
+
+        <div id="results-screen" class="results-card hidden">
+            <h2>🎉 Kuis Selesai! 🎉</h2>
+            <p>Terima kasih telah berpartisipasi. Hasil Anda:</p>
+            <div id="score-display" class="score-display"></div>
+            <button id="restart-btn" class="primary-btn">Coba Lagi</button>
+        </div>
+        
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
